@@ -1,0 +1,1 @@
+NeuroJet scripts are built using variables and the NeuroJet programming language.
